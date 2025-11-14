@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Certificado Web</title>
+<style>
+body { background:#F2F2F2; font-family:Calibri; }
+</style>
+</head>
+
+<body bgcolor="#F2F2F2" lang="ES-CO">
+
+<div align="center">
+
+<table border="0" cellspacing="0" cellpadding="0" style="border-collapse:collapse;">
+
+<tr>
+<td width="222">&nbsp;</td>
+<td width="273">&nbsp;</td>
+</tr>
+
+<tr>
+<td colspan="2" style="background:white;">
+<p style="text-align:center;">
+<img width="474" height="124" src="index_archivos/image001.png">
+</p>
+</td>
+</tr>
+
+<tr><td>&nbsp;</td><td>&nbsp;</td></tr>
+
+<tr>
+<td>
+<span id="fecha" style="color:gray; font-size:12px;"></span>
+</td>
+<td>&nbsp;</td>
+</tr>
+
+<tr><td>&nbsp;</td><td>&nbsp;</td></tr>
+
+<tr>
+<td colspan="2" style="background:white;">
+<p style="text-align:center;">
+<img width="41" height="41" src="index_archivos/image002.png">
+</p>
+</td>
+</tr>
+
+<tr>
+<td colspan="2" style="background:white; text-align:center;">
+<b>El certificado ha sido verificado exitosamente</b><br><br>
+<b>Consecutivo:</b> 00000060009-2025-1<br>
+<b>Contribuyente:</b> CENTRO COMERCIAL DON BENJI<br>
+<b>Identificación:</b> 900880338-3<br>
+<b>Dirección:</b> CARRERA 43 38 03<br>
+<b>Ref. Catastral:</b> 010200960007901<br>
+<b>Fecha Acta:</b> 11/08/2025<br>
+<b>Fecha Expedición:</b> 11/11/2025<br>
+<b>Fecha Expiración:</b> 11/11/2026<br><br>
+</td>
+</tr>
+
+</table>
+
+</div>
+
+<script>
+function pad(n){ return n<10 ? '0'+n : n; }
+function updateDate(){
+  const d = new Date();
+  const day = pad(d.getDate());
+  const month = pad(d.getMonth() + 1);
+  const year = d.getFullYear();
+  document.getElementById('fecha').textContent = day + '/' + month + '/' + year;
+}
+updateDate();
+</script>
+
+</body>
+</html>
